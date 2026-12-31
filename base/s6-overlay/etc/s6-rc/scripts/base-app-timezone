@@ -5,7 +5,7 @@
 # Configures the timezone
 # ==============================================================================
 
-bashio::log.info "Configuring timezone (${TZ:-None})..."
+bashio::log.debug "Configuring timezone (${TZ:-None})..."
 
 ln --symbolic --no-dereference --force "/usr/share/zoneinfo/${TZ:-UTC}" /etc/localtime
 echo "${TZ:-UTC}" > /etc/timezone
